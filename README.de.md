@@ -1,3 +1,5 @@
+<p align="center"><a href="README.md">English</a> | <b>Deutsch</b></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo/logo-dark.svg">
@@ -6,8 +8,6 @@
 </p>
 
 **Inoffizielles, lokales Dashboard für die EcoFlow DELTA Pro 3.** Es liest deine Powerstation direkt über Bluetooth und zeigt sie im Browser, im eigenen Netz und ohne Cloud.
-
-[English](README.md)
 
 > Kein Produkt von EcoFlow und nicht von EcoFlow unterstützt. Nutzung auf eigene Gefahr.
 

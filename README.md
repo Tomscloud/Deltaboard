@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> | <a href="README.de.md">Deutsch</a></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo/logo-dark.svg">
@@ -6,8 +8,6 @@
 </p>
 
 **Unofficial local dashboard for the EcoFlow DELTA Pro 3.** It reads your power station directly over Bluetooth and shows it in the browser, in your own network, without the cloud.
-
-[Deutsche Anleitung](README.de.md)
 
 > Not affiliated with, endorsed by or supported by EcoFlow. Use at your own risk.
 
