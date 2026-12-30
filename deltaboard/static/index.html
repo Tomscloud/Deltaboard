@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<title>Deltaboard (unofficial)</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <img src="icon.svg" width="32" height="32" alt="" />
+  <h1>Deltaboard</h1>
+  <span class="tagline" data-t="tagline"></span>
+  <span class="badge" id="demo" data-t="demo" hidden></span>
+  <button type="button" class="btn" id="lang" data-t="switch_language"></button>
+  <button type="button" class="btn" id="logout" data-t="logout" hidden></button>
+</header>
+<main>
+  <p class="alert" id="offline" role="alert" data-t="connection_lost" hidden></p>
+  <div class="eco" id="display"></div>
+
+  <div class="eco-cards">
+    <div class="card">
+      <div class="card-label" id="rt-label"></div>
+      <div class="card-value" id="rt">–</div>
+      <div class="card-sub" id="rt-sub"></div>
+      <div class="card-sub" id="rt-own"></div>
+    </div>
+    <div class="card">
+      <div class="card-label" data-t="card.charged"></div>
+      <div class="card-value" id="grid-kwh">–</div>
+      <div class="card-sub" data-t="card.from_grid"></div>
+    </div>
+    <div class="card">
+      <div class="card-label" data-t="card.solar"></div>
+      <div class="card-value gold" id="pv-kwh">–</div>
+      <div class="card-sub" id="pv-sub"></div>
+    </div>
+    <div class="card">
+      <div class="card-label" data-t="card.used"></div>
+      <div class="card-value" id="out-kwh">–</div>
+      <div class="card-sub" data-t="card.at_output"></div>
+    </div>
+  </div>
+
+  <section class="panel">
+    <h2 class="panel-title" data-t="chart.history"></h2>
+    <div class="chart-box tall"><canvas id="chart"></canvas></div>
+  </section>
+  <section class="panel">
+    <h2 class="panel-title" data-t="chart.solar"></h2>
+    <div class="chart-box"><canvas id="pv-chart"></canvas></div>
+  </section>
+
+  <section class="panel" id="ac-panel" hidden>
+    <div class="panel-head">
+      <label class="panel-title" for="ac-chg" data-t="ac.title"></label>
+      <span class="ac-chg-now" id="ac-chg-now">–</span>
+    </div>
+    <input type="range" id="ac-chg" class="ac-chg" min="400" max="2900" step="100" disabled />
+    <div class="ac-chg-scale"><span id="ac-chg-min">400 W</span><span id="ac-chg-max">–</span></div>
+    <div class="card-sub" id="ac-chg-note" role="status"></div>
+  </section>
+
+  <div class="two">
+    <section class="panel">
+      <h2 class="panel-title" data-t="src.title"></h2>
+      <table class="table">
+        <thead><tr><th data-t="src.source"></th><th data-t="src.now"></th><th data-t="src.today"></th></tr></thead>
+        <tbody id="sources"></tbody>
+      </table>
+    </section>
+    <section class="panel">
+      <h2 class="panel-title" data-t="guard.title"></h2>
+      <table class="table"><tbody id="guard"></tbody></table>
+    </section>
+  </div>
+</main>
+<footer data-t="footer"></footer>
+<script src="chart.js"></script>
+<script src="i18n.js"></script>
+<script src="display.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

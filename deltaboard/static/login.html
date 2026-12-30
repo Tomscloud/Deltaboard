@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<title>Deltaboard (unofficial)</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="login">
+<form class="panel" id="form">
+  <img src="icon.svg" width="44" height="44" alt="" />
+  <h1>Deltaboard</h1>
+  <label for="password" data-t="login.password"></label>
+  <input type="password" id="password" autocomplete="current-password" required autofocus />
+  <button type="submit" class="btn primary" data-t="login.submit"></button>
+  <p class="card-sub" id="error" role="alert"></p>
+</form>
+<script src="i18n.js"></script>
+<script src="login.js"></script>
+</body>
+</html>

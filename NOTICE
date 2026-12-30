@@ -1,0 +1,12 @@
+Deltaboard (unofficial)
+Not affiliated with, endorsed by or supported by EcoFlow. "EcoFlow" and "DELTA Pro 3"
+are trademarks of their respective owner and only used to name the supported device.
+
+This product includes third-party software:
+
+- deltaboard/eflib: Bluetooth protocol library from
+  https://github.com/rabits/ha-ef-ble, Apache License 2.0
+  (see deltaboard/eflib/LICENSE and deltaboard/eflib/VERSION).
+  Unmodified copy, without login.py.
+- deltaboard/static/chart.js: Chart.js 4.4.4, https://www.chartjs.org, MIT License
+  (c) 2014-2024 Chart.js Contributors

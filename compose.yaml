@@ -1,0 +1,21 @@
+# Linux only: the container uses the Bluetooth service (BlueZ) of the host over D-Bus.
+#   docker compose build
+#   docker compose run --rm dashboard setup
+#   docker compose up -d
+services:
+  dashboard:
+    build: .
+    image: deltaboard
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - data:/data
+      - /run/dbus:/run/dbus:ro
+      - /etc/localtime:/etc/localtime:ro # the energy counters start again at local midnight
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  data:

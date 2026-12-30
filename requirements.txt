@@ -1,0 +1,7 @@
+bleak==3.1.0
+bleak-retry-connector==4.7.1
+ecdsa==0.19.2
+flask>=3.0,<4
+protobuf==6.33.6
+pycryptodome==3.24.1
+waitress>=3.0,<4

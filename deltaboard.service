@@ -1,0 +1,22 @@
+[Unit]
+Description=Deltaboard (unofficial)
+After=network-online.target bluetooth.service
+Wants=network-online.target bluetooth.service
+ConditionPathExists=/var/lib/deltaboard/config.json
+
+[Service]
+User=deltaboard
+WorkingDirectory=/opt/deltaboard
+ExecStart=/opt/deltaboard/venv/bin/python -B -m deltaboard run
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=20
+StateDirectory=deltaboard
+StateDirectoryMode=0700
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
