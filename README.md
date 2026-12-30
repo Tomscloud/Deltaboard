@@ -7,7 +7,9 @@
   </picture>
 </p>
 
-**Unofficial local dashboard for the EcoFlow DELTA Pro 3.** It reads your power station directly over Bluetooth and shows it in the browser, in your own network, without the cloud.
+# Deltaboard: unofficial EcoFlow DELTA Pro 3 dashboard
+
+**Local monitoring for the EcoFlow DELTA Pro 3 over Bluetooth, without the cloud.** Deltaboard reads your power station directly and shows battery, solar, input and output in the browser, in your own network. Self-hosted on a small Linux computer, with an install script or Docker.
 
 > Not affiliated with, endorsed by or supported by EcoFlow. Use at your own risk.
 
