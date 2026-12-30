@@ -53,7 +53,7 @@ Then open <http://127.0.0.1:8080>.
 
 ## Installation
 
-Choose one of the two ways. Close the EcoFlow app on your phone first. Both start with the download:
+Choose one of the two ways. Close the EcoFlow app on your phone first. Both start with the download (if `git` is missing: `sudo apt install git`):
 
 ```sh
 git clone https://github.com/Tomscloud/Deltaboard.git
