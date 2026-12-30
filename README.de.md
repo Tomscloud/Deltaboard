@@ -131,7 +131,7 @@ Das Gerät sendet die Leistung in Watt. Die Energie (kWh) rechnet Deltaboard dar
 | System | Debian 13 auf x86-64, Installationsskript und Docker |
 | Noch nicht getestet | Raspberry Pi, Ubuntu, Versionen mit 120/240 V, Abholen der Benutzer-ID per Anmeldung |
 
-Läuft es bei dir, oder nicht? Bitte ein Issue anlegen.
+Läuft es bei dir? Ideen, Fragen und Erfahrungen gern in den [Discussions](https://github.com/Tomscloud/Deltaboard/discussions). Wenn etwas nicht funktioniert, bitte ein [Issue](https://github.com/Tomscloud/Deltaboard/issues) mit System und Firmware-Version anlegen. Nie Seriennummer, Benutzer-ID oder Passwörter posten.
 
 ## Entwicklung
 
